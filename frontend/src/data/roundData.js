@@ -125,6 +125,16 @@ const roundData = {
           response: {},
         },
         {
+          title: 'Academy Interview',
+          prompt: (
+            <b>
+              Only fill out this section if you interviewed an Academy candidate! Rubric and notes template is attached to the Academy Interview guide, so just paste over your answers from there.
+            </b>
+          ),
+          type: 'notes',
+          response: {},
+        },
+        {
           title: 'Category',
           description: [
             <b>
